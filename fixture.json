@@ -1,0 +1,46 @@
+{
+ "prior": {
+  "identity": {
+   "index.mjs": "cb98aa33f5ae16d5dcdb531a6546f0e0d7b37e94eb00d3b893a935e6a30718f1",
+   "dist/rattlebuild.wasm": "e8ec797dca644786e713ad81e5b21dbf74af56e85cd8a092aba8d9bdb27ae94b",
+   "benchmark/frontend.mjs": "f67da4ccf50c3eb63c24b5e0ed7fd9a06e050f350651b96fbe8f3aadc24e667f"
+  },
+  "outputDigests": [
+   "09164bbbdc59f87a35e85ba07971a3891e79c5f070ea440c021845835e03a961",
+   "6e7e06603d78469c74313291944132bb0118d01411bdcfc5f4f4c4281653a363",
+   "ab0000f071467fca182597eb478e172830bdaa183df7cc27a26f52e6287eb493",
+   "09164bbbdc59f87a35e85ba07971a3891e79c5f070ea440c021845835e03a961"
+  ]
+ },
+ "main": {
+  "identity": {
+   "index.mjs": "a62f7e2e567b8931df04dbfa6a09377d87609b165d23fdfe8973b8ea516a9598",
+   "dist/rattlebuild.wasm": "12155c5718998734ac32fbcf0100990469a6d3a00abf59628a4f69c03bff70bb",
+   "benchmark/frontend.mjs": "f67da4ccf50c3eb63c24b5e0ed7fd9a06e050f350651b96fbe8f3aadc24e667f"
+  },
+  "outputDigests": [
+   "09164bbbdc59f87a35e85ba07971a3891e79c5f070ea440c021845835e03a961",
+   "6e7e06603d78469c74313291944132bb0118d01411bdcfc5f4f4c4281653a363",
+   "ab0000f071467fca182597eb478e172830bdaa183df7cc27a26f52e6287eb493",
+   "09164bbbdc59f87a35e85ba07971a3891e79c5f070ea440c021845835e03a961"
+  ]
+ },
+ "moon": {
+  "identity": {
+   "index.mjs": "a62f7e2e567b8931df04dbfa6a09377d87609b165d23fdfe8973b8ea516a9598",
+   "dist/rattlebuild.wasm": "12155c5718998734ac32fbcf0100990469a6d3a00abf59628a4f69c03bff70bb",
+   "benchmark/frontend.mjs": "f67da4ccf50c3eb63c24b5e0ed7fd9a06e050f350651b96fbe8f3aadc24e667f"
+  },
+  "outputDigests": [
+   "7f8a9d49088026dd5b5c5522e2ca55e7d9f3725023c25c4ff49dfbbc43da456e",
+   "b0fb3542814d24c4761ef8a81879f5506d21d551a925d5f77452191b69b76cab",
+   "f13c72388aa5d81f5fa7d30c428f3d54a6a01f5006d1a672861933261af1780c",
+   "7f8a9d49088026dd5b5c5522e2ca55e7d9f3725023c25c4ff49dfbbc43da456e"
+  ]
+ },
+ "linker": {
+  "frontend.mjs": "1a5db3103ffc25ce3773da3f0101606d05d2b6fddc838468e60a52ea5e43a53a",
+  "lexer.mjs": "7f88a26b4faeda123946c2527c62d50a22d9e187d7db3c4a17e49ec9705265e6",
+  "linker.mjs": "b07aa319a3ddc2351663dbbead99e7b38a4efedd0f9b82ebfbcf69f75738687b"
+ }
+}
